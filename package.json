@@ -1,0 +1,20 @@
+{
+  "name": "labdemo",
+  "version": "1.0.0",
+  "description": "Thios is lab 8",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/purvkpatel"
+  },
+  "license": "ISC",
+  "author": "Purv",
+  "type": "git",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass --no-source-map scss:css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.94.0"
+  }
+}
